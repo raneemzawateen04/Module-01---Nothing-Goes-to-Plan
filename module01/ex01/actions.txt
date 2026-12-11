@@ -1,0 +1,11 @@
+| Action | Owner | Deadline |
+|--------|-------|----------|
+| Send the Matt Brass renders to Helena | Sofia | Within 3 days |
+| Prepare the 3 Matt Brass prototypes | Thomas | Within 9 days |
+| Confirm the exact first-shipment quantity and the separate delivery of 300 additional globes with Aiko | Arthur Dent | Within 4 days |
+| Finalise transport booking for the 1,500 globes and arrange the later shipment of 300 extra globes | Aiko | Confirm the carrier booking within 4 days; extra globes one week after the first delivery |
+| Arrange a call with Helena and confirm the plan of 1,500 units at launch and 300 additional units one week later | Arthur Dent | Within the next few days |
+| Send Marek the AUBE status update, including current status, risks and recommendation | Arthur Dent | Before the management committee meeting in 2 days at 9:00 AM |
+| Update the AUBE packaging files with the new Bazar Betelgeuse logo and brand guidelines | Sofia | Before printing; final file deadline to be confirmed |
+| Confirm when the final packaging files are needed and whether Helena's approval is required before printing | Arthur Dent | As soon as possible, before printing |
+| Coordinate the separate delivery of 300 additional finished lamps with Thomas and Aiko, subject to Helena's agreement | Arthur Dent | Agree on the plan within the next few days; delivery one week after launch |
